@@ -1,0 +1,75 @@
+Question: What is a PEAS representation?
+
+#1  Module 1.2  INTELLIGENT AGENT (AGENT  ENVIRONMENT)+RATIONAL AGENT _STRUCTURE OF AI AGENT-PEAS REPRESENTATION.pptx (slide 38)  distance=0.461
+Four important components of a task environment (PEAS)
+                                                       PEAS is a framework used to describe the task environment of an intelligent agent.   Letter | Meaning | Explanation P | Performance Measure | How success is evaluated E | Environment | Where the agent operates A | Actuators | How the agent perf...
+
+#2  Module 1.2  INTELLIGENT AGENT (AGENT  ENVIRONMENT)+RATIONAL AGENT _STRUCTURE OF AI AGENT-PEAS REPRESENTATION.pptx (slide 36)  distance=0.673
+Component | Description | Example (Self-driving Car) P – Performance Measure | Defines how success is evaluated | Safe driving, reaching destination, obeying rules E – Environment | The surroundings in which the agent operates | Roads, traffic, weather, pedestrians A – Actuators | Tools or devices t...
+
+#3  Module 1.2  INTELLIGENT AGENT (AGENT  ENVIRONMENT)+RATIONAL AGENT _STRUCTURE OF AI AGENT-PEAS REPRESENTATION.pptx (slides 39-41)  distance=0.723
+Task environment In Artificial Intelligence (AI), a task environment refers to the setting or context within which an intelligent agent operates and performs tasks.  It defines everything that affects how the agent perceives, decides, and acts to achieve its goals.  A task environment is the problem...
+
+Question: What are the types of agents?
+
+#1  Module 1.2  INTELLIGENT AGENT (AGENT  ENVIRONMENT)+RATIONAL AGENT _STRUCTURE OF AI AGENT-PEAS REPRESENTATION.pptx (slides 1-5)  distance=0.351
+Module 1: Intelligent Agents AGENTS AND ENVIRONMENT  CONCEPT OF RATIONALITY  NATURE OF ENVIRONMENT STRUCTURE OF AGENTS  Type | Example | Description Simple reflex agent | Automatic room light | Senses motion → turns light on/off. Thermostat | Adjusts temperature based on readings. |  Washing machine...
+
+#2  Types of Agents.pptx (slides 1-2)  distance=0.384
+Types of Agents https://www.geeksforgeeks.org/artificial-intelligence/agents-artificial-intelligence/  Type of Agent | Description | Example Simple Reflex Agent | Acts only based on current percept (no memory). | Automatic door sensor Model-Based Reflex Agent | Uses internal memory of past percepts ...
+
+#3  Module 1.2  INTELLIGENT AGENT (AGENT  ENVIRONMENT)+RATIONAL AGENT _STRUCTURE OF AI AGENT-PEAS REPRESENTATION.pptx (slides 6-8)  distance=0.407
+Agents and Environment
+                       Environment: The environment is everything that the agent interacts with.
+                                                                                                An agent’s performance depends on how well it perceives and acts within its environment. Agent–Environment Interaction: The agent perceives the environment using sensors. The agent decides what action t...
+
+Question: how does a program decide what to do based on what it senses?
+
+#1  Extra read 2.2 Knowledge based agents.pdf (page 6)  distance=0.492
+For example, In a sprinkler activating system the knowledge base has information like  "the soil is dry" as well as "if the soil is dry then turn on sprinkler." This describes what the  system knows.  • Logical Level  This level describes how the knowledge is represented and processed. The agent use...
+
+#2  Module 1.1 Introduction.pptx (slide 21)  distance=0.503
+Thinking humanly: The cognitive modeling approach  If we are going to say that a given program thinks like a human, we must have some determining how humans think. We need to get inside the actual workings of human minds. There are three ways to do this: 1. Through introspection -trying to catch our...
+
+#3  Extra read 2.2 Knowledge based agents.pdf (page 5)  distance=0.524
+evel  At this level, the focus is on what the agent knows. The agent make decisions from the  facts, rules, and the logical relationship found in its knowledge base.
+
+Question: What is the capital of France?
+
+#1  Module 1.4 Problem Solving Agent.pptx (slide 5)  distance=0.831
+3) A description of what each action does; the formal name for this is the transition model. We also use the term successor to refer to any state reachable from a given state by a single action. For example, we have             RESULT(In(Arad),Go(Zerind)) = In(Zerind)  4) The goal test, which determ...
+
+#2  Module 1.4 Problem Solving Agent.pptx (slide 5)  distance=0.831
+led “checkmate,” where the opponent’s king is under attack and can’t escape. *Singleton set {In(Bucharest)}: The goal is defined as a set with only one element.
+
+#3  Extra read 2.2 Knowledge based agents.pdf (page 6)  distance=0.849
+le in healthcare, finance, cybersecurity, and intelligent  automation.
+
+Question: What is a problem solving agent?
+
+#1  Extra read 3 Problem solving agents.pptx (slide 5)  distance=0.122
+Problem-Solving Agent-definition
+                                 A problem-solving agent is an intelligent system that decides what actions to take in order to reach a particular goal. It works by searching through a set of possible actions and states until it finds the goal. It is a type of goal-based agent in AI that decides wh...
+
+#2  Extra read 3 Problem solving agents.pptx (slides 1-3)  distance=0.150
+Problem-solving:
+                 Problem-solving agents  Problem solving- Introduction Problem solving is a fundamental concept in artificial intelligence (AI) where systems are designed to identify challenges, make decisions and find efficient solutions.  AI uses agents which are systems that perceive their envir...
+
+#3  Module 1.2  INTELLIGENT AGENT (AGENT  ENVIRONMENT)+RATIONAL AGENT _STRUCTURE OF AI AGENT-PEAS REPRESENTATION.pptx (slides 60-61)  distance=0.197
+Problem-Solving Agent
+                      A problem-solving agent is an intelligent agent that finds a sequence of actions to reach a desired goal from a given initial state. It doesn’t just react — it plans ahead by reasoning about actions and their outcomes.  Step | Description 1. Define the goal | What do we want t...
+
+Question: How does a knowledge-based agent work?
+
+#1  Extra read 2.2 Knowledge based agents.pdf (page 2)  distance=0.199
+First, the Knowledge-Based Agent receives data from the environment through its  sensors. It then retrieves relevant information, rules, and facts from the Knowledge  Base (KB) to understand the context.  Next, the agent processes this information through the Inference System, using  techniques such...
+
+#2  Module 1.3 Knowledge Based Agent.pptx (slides 16-17)  distance=0.202
+Various levels of Knowledge Based Agent
+                                        A knowledge-based agent can be understood at multiple levels, each explaining a distinct aspect of how it perceives, processed, and acted. Following are the various level of Knowledge based agent −  Knowledge level
+                                                                                                     At this level, the focus is on what the age...
+
+#3  Module 1.3 Knowledge Based Agent.pptx (slides 14-15)  distance=0.205
+How a Knowledge-Based Agents works
+                                    A Knowledge-Based Agent continuously perceives its environment, utilizes stored knowledge for reasoning, and makes informed decisions.  MAKE-PERCEPT-SENTENCE: The agent updates its knowledge base with whatever it observes(environment) at time t by converting the ...
+
