@@ -3,3 +3,6 @@ python-dotenv
 chromadb
 pypdf
 python-pptx
+fastapi
+uvicorn
+python-multipart

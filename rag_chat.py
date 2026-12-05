@@ -75,12 +75,10 @@ def answer(history, question):
     """Returns (reply, hits, standalone_question)."""
     standalone = rewrite_question(history, question)
 
-    
     hits = [h for h in search(standalone, TOP_K) if h["distance"] <= MAX_DISTANCE]
     if not hits:
         return NO_ANSWER, [], standalone  
 
-    # Step 2: generate an answer grounded in those chunks
     messages = (
         [{"role": "system", "content": SYSTEM_PROMPT}]
         + history[-MAX_HISTORY:]
